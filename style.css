@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e8e8e8;
+    padding: 20px;
+}
+
+.container {
+    background: #ffffff;
+    border: 3px solid #555;
+    padding: 30px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 20px;
+    border-bottom: 3px solid #555;
+    padding-bottom: 15px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    color: #333;
+    font-size: 13px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #888;
+    font-size: 14px;
+    background: #f5f5f5;
+}
+
+input:focus {
+    outline: none;
+    background: #fff;
+    border-color: #4a90e2;
+}
+
+.results {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.result-box {
+    padding: 15px;
+    border: 2px solid #555;
+    background: #f9f9f9;
+}
+
+.result-label {
+    color: #666;
+    font-size: 11px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.result-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4a90e2;
+}
+
+.state-description {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
+
+.info {
+    margin-top: 25px;
+    padding: 15px;
+    border: 2px solid #555;
+    background: #f0f8ff;
+    font-size: 12px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.info strong {
+    display: block;
+    margin-bottom: 8px;
+    border-bottom: 2px solid #4a90e2;
+    padding-bottom: 5px;
+}
